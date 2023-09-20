@@ -1,0 +1,1 @@
+Godot Game Engine License: [https://godotengine.org/license/](https://godotengine.org/license/)
